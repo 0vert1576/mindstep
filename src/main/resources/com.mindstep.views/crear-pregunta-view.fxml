@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.mindstep.controller.CrearPreguntaController"
+            prefHeight="550.0" prefWidth="600.0"
+            style="-fx-background-color: #f0f4f8;">
+    <VBox spacing="12" layoutX="30" layoutY="20" prefWidth="540">
+        <Label text="Crear Nueva Pregunta" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Tema:" prefWidth="80"/>
+            <ComboBox fx:id="cbTema" prefWidth="300" promptText="Selecciona un tema"/>
+        </HBox>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Tipo:" prefWidth="80"/>
+            <ComboBox fx:id="cbTipoPregunta" prefWidth="300" promptText="Selecciona tipo de pregunta"/>
+        </HBox>
+
+        <Label text="Enunciado de la pregunta:"/>
+        <TextArea fx:id="txtEnunciado" promptText="Escribe la pregunta aquí..."
+                  prefRowCount="3" wrapText="true"/>
+
+        <Label fx:id="lblOpciones" text="Opciones de respuesta:"/>
+
+        <GridPane hgap="10" vgap="8">
+            <CheckBox fx:id="chkCorrecta1" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <TextField fx:id="txtOpcion1" promptText="Opción 1" prefWidth="400"
+                       GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+            <CheckBox fx:id="chkCorrecta2" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <TextField fx:id="txtOpcion2" promptText="Opción 2" prefWidth="400"
+                       GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+            <CheckBox fx:id="chkCorrecta3" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+            <TextField fx:id="txtOpcion3" promptText="Opción 3" prefWidth="400"
+                       GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+            <CheckBox fx:id="chkCorrecta4" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+            <TextField fx:id="txtOpcion4" promptText="Opción 4" prefWidth="400"
+                       GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+        </GridPane>
+
+        <Label text="* Marca las casillas de las respuestas correctas"
+               style="-fx-font-size: 11px; -fx-text-fill: #7f8c8d;"/>
+
+        <HBox spacing="15" alignment="CENTER">
+            <Button text="Guardar Pregunta" onAction="#guardarPregunta"
+                    style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-size: 14px;
+                           -fx-pref-width: 150px; -fx-pref-height: 40px; -fx-cursor: hand;"/>
+            <Button text="Cancelar" onAction="#cancelar"
+                    style="-fx-background-color: #95a5a6; -fx-text-fill: white; -fx-font-size: 14px;
+                           -fx-pref-width: 150px; -fx-pref-height: 40px; -fx-cursor: hand;"/>
+        </HBox>
+    </VBox>
+</AnchorPane>

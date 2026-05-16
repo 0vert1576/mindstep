@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.mindstep.controller.SesionEstudioController"
+            prefHeight="500.0" prefWidth="600.0"
+            style="-fx-background-color: #f0f4f8;">
+
+    <fx:define>
+        <ToggleGroup fx:id="grupoOpciones"/>
+    </fx:define>
+
+    <VBox spacing="15" layoutX="30" layoutY="20" prefWidth="540">
+        <Label text="Sesión de Estudio" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+        <HBox spacing="10">
+            <Label text="Tema:"/>
+            <ComboBox fx:id="cbTema" prefWidth="300"/>
+        </HBox>
+
+        <Button text="Iniciar Sesión" onAction="#iniciarSesion"
+                style="-fx-background-color: #e67e22; -fx-text-fill: white; -fx-font-size: 14px;"/>
+
+        <Label fx:id="lblPregunta" wrapText="true" style="-fx-font-size: 16px; -fx-padding: 10px;"/>
+
+        <RadioButton fx:id="rbOpcion1" toggleGroup="$grupoOpciones" visible="false"/>
+        <RadioButton fx:id="rbOpcion2" toggleGroup="$grupoOpciones" visible="false"/>
+        <RadioButton fx:id="rbOpcion3" toggleGroup="$grupoOpciones" visible="false"/>
+        <RadioButton fx:id="rbOpcion4" toggleGroup="$grupoOpciones" visible="false"/>
+
+        <TextField fx:id="txtRespuestaAbierta" promptText="Escribe tu respuesta..." visible="false"/>
+
+        <Button fx:id="btnResponder" text="Responder" onAction="#responder"
+                style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-size: 14px;"/>
+
+        <Label fx:id="lblFeedback" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+
+        <HBox spacing="20">
+            <Label fx:id="lblXP" text="XP Sesión: 0"/>
+            <Label fx:id="lblRacha" text="Racha: 0🔥"/>
+        </HBox>
+
+    </VBox>
+</AnchorPane>

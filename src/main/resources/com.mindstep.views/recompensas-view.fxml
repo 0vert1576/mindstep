@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.mindstep.controller.RecompensasController"
+            prefHeight="500.0" prefWidth="600.0"
+            style="-fx-background-color: #f0f4f8;">
+    <VBox spacing="20" layoutX="30" layoutY="20" prefWidth="540">
+        <Label text="🏆 Recompensas y Logros"
+               style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+
+        <Label text="Estas son las insignias que puedes desbloquear conforme avanzas en tu aprendizaje."
+               style="-fx-font-size: 14px; -fx-text-fill: #7f8c8d;" wrapText="true"/>
+
+        <Separator/>
+
+        <ScrollPane fitToWidth="true" prefHeight="350"
+                    style="-fx-background-color: transparent; -fx-border-color: transparent;">
+            <VBox fx:id="contenedorRecompensas" spacing="10"
+                  style="-fx-padding: 10px;"/>
+        </ScrollPane>
+
+        <Label text="🏆 = Desbloqueada | 🔒 = Bloqueada (necesitas más XP)"
+               style="-fx-font-size: 12px; -fx-text-fill: #95a5a6;"/>
+    </VBox>
+</AnchorPane>
